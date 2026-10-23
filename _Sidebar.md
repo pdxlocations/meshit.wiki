@@ -9,3 +9,5 @@
 - [Development and Releases](Development-and-Releases)
 - [Troubleshooting](Troubleshooting)
 - [Hardware and Presets](Hardware-and-Presets)
+
+- [T-Deck standalone chat](T-Deck)
